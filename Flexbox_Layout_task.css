@@ -1,0 +1,21 @@
+.stack-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: blanchedalmond;
+}
+
+.card {
+  position: sticky;
+  /* Staggers each card by 20px so you can see the tops of cards underneath */
+  top: calc(20px + (var(--index) * 20px)); 
+  
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 40px;
+  min-height: 250px;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+}
+

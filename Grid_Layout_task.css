@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container {
+    height: 100%;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    padding-top: 16px;
+    /* padding-bottom: 50px; */
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.sub_container_1 {
+    height: 250px;
+    width: 220px;
+    background-color: pink;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.sub_container_2 {
+    height: 250px;
+    width: 220px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    float: left;
+    margin: 8px;
+    
+}
+
+.sub_container_3 {
+    height: 250px;
+    width: 220px;
+    background-color: pink;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.sub_container_4 {
+    height: 250px;
+    width: 200px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    margin-left: 8px;
+   
+}
+
+.sub_container_5 {
+    height: 250px;
+    width: 220px;
+    background-color: pink;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    margin: 8px;
+}
+
+.sub_container_6 {
+    height: 250px;
+    width: 220px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.sub_container_7 {
+    height: 250px;
+    width: 220px;
+    background-color: pink;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.sub_container_8 {
+    height: 250px;
+    width: 220px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    float: left;
+    margin: 8px;
+    
+}
+
+.sub_container_9 {
+    height: 250px;
+    width: 220px;
+    background-color: pink;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.sub_container_10 {
+    height: 250px;
+    width: 200px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    margin-left: 8px;
+   
+}
+
+.sub_container_11 {
+    height: 250px;
+    width: 220px;
+    background-color: pink;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    margin: 8px;
+}
+
+.sub_container_12 {
+    height: 250px;
+    width: 220px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+
+}
